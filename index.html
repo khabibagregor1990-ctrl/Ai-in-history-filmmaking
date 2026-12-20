@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2ede3">
+  <meta name="description" content="Тарихты зертте, дерекпен дәлелде, кино тілімен баянда. Қазақ тіліндегі интерактивті дәріс.">
+  <title>Тарих киностудиясы — QAZTARIH</title>
+  <link rel="icon" href="/assets/images/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic-ext" rel="stylesheet">
+  <script>try{if(localStorage.getItem('qaztarih-theme')==='night')document.documentElement.dataset.theme='night'}catch{}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+  <div class="site-background-video" aria-hidden="true">
+    <video class="site-background-media" autoplay muted loop playsinline preload="metadata" poster="/images/qaztarih-background-poster.jpg" tabindex="-1">
+      <source src="/videos/qaztarih-background.mp4" type="video/mp4">
+    </video>
+  </div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="QAZTARIH — басты бетке">
+      <span class="brand-mark" aria-hidden="true">Q</span>
+      <span class="brand-name">QAZ<span>TARIH</span><small>ТАРИХ КИНОСТУДИЯСЫ</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Дәріс тараулары">
+      <a href="#idea">Идея</a><a href="#process">Үдеріс</a><a href="#verification">Тексеру</a><a href="#assessment">Бағалау</a>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" aria-label="Түнгі архив тақырыбына ауысу" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">ТҮН</span>
+      </button>
+      <div class="header-meta"><span class="live-dot"></span><span>ИНТЕРАКТИВТІ ДӘРІС</span><i></i><span>12 МИН</span></div>
+    </div>
+    <button class="menu-toggle" aria-label="Мәзірді ашу" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>ТАРИХ КИНОСТУДИЯСЫ</span><b></b><span>ИНТЕРАКТИВТІ ДӘРІС</span></div>
+          <h1 id="hero-title"><span>Тарихты</span><span>зертте.</span><em>Кино тілімен<br>баянда.</em></h1>
+          <p class="hero-lead">Оқиғаны зертте. Әр тұжырымды дерекпен тексер. Тарихи ойыңды кино тілімен жеткіз.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#idea">Дәрісті бастау <span aria-hidden="true">↘</span></a>
+            <a class="hero-secondary" href="#process">Өндіріс кезеңдерін көру <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-note"><span class="note-index">Q / 01</span><p>Әр кадрдың<br>ар жағында<br>дәлел бар.</p></aside>
+        <div class="hero-bottom"><span class="hero-caption">Пайдаланушы ұсынған фон-бейне — көрнекілік үшін; тарихи дерек емес.</span><a href="#idea" class="scroll-cue"><span>ТӨМЕНГЕ ЖЫЛЖЫТ</span><b></b></a><span>01 — 05</span></div>
+      </div>
+    </section>
+
+    <div class="lesson-shell">
+      <aside class="chapter-rail" aria-label="Оқу прогресі">
+        <span class="rail-label">ДӘРІС</span>
+        <a class="rail-item active" href="#idea" data-rail="idea"><span>01</span></a>
+        <a class="rail-item" href="#process" data-rail="process"><span>02</span></a>
+        <a class="rail-item" href="#verification" data-rail="verification"><span>03</span></a>
+        <a class="rail-item" href="#assessment" data-rail="assessment"><span>04</span></a>
+        <a class="rail-item" href="#quiz" data-rail="quiz"><span>05</span></a>
+        <span class="rail-end">Q</span>
+      </aside>
+
+      <section class="section section-idea" id="idea" aria-labelledby="idea-title">
+        <div class="section-index"><span>01</span><i></i><span>НЕГІЗГІ ИДЕЯ</span></div>
+        <div class="idea-layout">
+          <div class="idea-heading"><p class="kicker">КӨРЕРМЕННЕН — ЗЕРТТЕУШІГЕ</p><h2 id="idea-title">Тарихты<br>көру аз.<br><em>Түсіну керек.</em></h2></div>
+          <div class="idea-body"><p class="lead-serif">Фильм жасау — әуелі дұрыс сұрақ қоюдан басталады.</p><p>«Тарих киностудиясы» жобасында білім алушы тарихи тақырыпты зерттейді, дереккөздерді салыстырады, дәлелді сценарий жазады және қысқаметражды фильм арқылы өз түсінігін ұсынады.</p><p>Кино — тарих сабағын алмастырмайды. Ол зерттеуді, талдауды, шығармашылық шешімді және білімді қорғауды бір арнаға тоғыстыратын оқу өнімі.</p>
+            <div class="idea-callout"><span class="callout-mark">“</span><div><b>Негізгі сұрақ</b><p>Бұл оқиға неліктен болды және оның қоғамға әсері қандай?</p></div></div>
+          </div>
+        </div>
+        <div class="idea-image-grid">
+          <figure class="image-card image-card-archive"><img src="/images/archival-history.jpg" alt="Қазақстан тарихына қатысты архивтік фотоматериалдардың шынайы бейнесі" loading="lazy"><figcaption><span>АРХИВТІК МҰРА</span><a href="https://voicesoncentralasia.org/archival-treasures-of-kazakhstan-offer-new-images-and-voices-of-its-history/" target="_blank" rel="noreferrer">Қазақстан тарихының архив қоры ↗</a></figcaption></figure>
+          <div class="image-quote"><span class="quote-rule"></span><p>«Дереккөзсіз тарихи тұжырымды қорғау қиын.»</p><small>ЖОБАНЫҢ ӘДІСТЕМЕЛІК ҚАҒИДАСЫ</small><figure><img src="/images/balbal-stones.jpg" alt="Қырғызстандағы Бурана кешеніне қойылған балбал тастар — Орталық Азияның түркі дәуіріне қатысты салыстырмалы көрнекі мысал" loading="lazy"><figcaption><a href="https://silkadv.com/" target="_blank" rel="noreferrer">Орталық Азиядағы түркі дәуірінің тас мүсіндері · Silk Road Adventures ↗</a></figcaption></figure></div>
+          <figure class="image-card image-card-production"><img src="/images/film-set.jpg" alt="Түсірілім алаңындағы оператор мен камераның нақты фотосуреті" loading="lazy"><figcaption><span>АВТОРЛЫҚ ӨНІМ</span><a href="https://www.sonycine.com/" target="_blank" rel="noreferrer">Киноөндіріс барысы · Sony Cine ↗</a></figcaption></figure>
+        </div>
+        <div class="idea-footer"><span>ЖОБАНЫҢ ТІРЕК СҰРАҒЫ</span><span>Қандай тұжырымымды қай дерек растайды?</span><a href="#process">Өндіріс кезеңдеріне өту <b>↓</b></a></div>
+      </section>
+
+      <section class="section section-process" id="process" aria-labelledby="process-title">
+        <div class="section-index"><span>02</span><i></i><span>ӨНДІРІС ЖОЛЫ</span></div>
+        <div class="process-header"><div><p class="kicker">ИДЕЯДАН — ҚОРҒАУҒА</p><h2 id="process-title">Сегіз кезең.<br><em>Бір жауапты тарих.</em></h2></div><p>Әр кезең келесі қадамға негіз дайындайды. Кез келген көріністің тарихи дәлелі болуы керек.</p></div>
+        <div class="process-layout">
+          <div class="step-list" role="list" aria-label="Фильм жасау кезеңдері">
+            <button class="step-button active" data-step="0" aria-pressed="true"><span>01</span><span>Тақырып пен сұрақ</span><b>↗</b></button>
+            <button class="step-button" data-step="1" aria-pressed="false"><span>02</span><span>Дереккөздерді іздеу</span><b>↗</b></button>
+            <button class="step-button" data-step="2" aria-pressed="false"><span>03</span><span>Тарихи досье</span><b>↗</b></button>
+            <button class="step-button" data-step="3" aria-pressed="false"><span>04</span><span>Сценарий мен жоспар</span><b>↗</b></button>
+            <button class="step-button" data-step="4" aria-pressed="false"><span>05</span><span>Фильм өндірісі</span><b>↗</b></button>
+            <button class="step-button" data-step="5" aria-pressed="false"><span>06</span><span>Тарихи верификация</span><b>↗</b></button>
+            <button class="step-button" data-step="6" aria-pressed="false"><span>07</span><span>Жобаны қорғау</span><b>↗</b></button>
+            <button class="step-button" data-step="7" aria-pressed="false"><span>08</span><span>Цифрлық қорға енгізу</span><b>↗</b></button>
+          </div>
+          <article class="step-detail" aria-live="polite">
+            <div class="detail-top"><span id="step-number">01 / 08</span><span class="detail-dot"></span><span id="step-phase">ЗЕРТТЕУ</span></div>
+            <h3 id="step-title">Алдымен — зерттеу сұрағы.</h3><p id="step-text">Оқу бағдарламасына сай тарихи тақырып таңдап, фильм жауап беретін негізгі сұрақты нақтыла. Сұрақ бүкіл команданың зерттеу бағытын айқындайды.</p>
+            <div class="detail-task"><span>НӘТИЖЕСІ</span><b id="step-output">Зерттеу сұрағы және нақты тақырып</b></div>
+            <div class="detail-progress"><span id="step-progress-label">1 / 8 қадам</span><div><i id="step-progress-bar"></i></div></div>
+          </article>
+        </div>
+        <div class="process-principle"><span>◎</span><p>Дерекпен расталмаған көркем шешім дайын фильмде факт ретінде көрсетілмеуі керек.</p><span>НЕГІЗГІ ЕРЕЖЕ</span></div>
+      </section>
+
+      <section class="section section-verification" id="verification" aria-labelledby="verification-title">
+        <div class="section-index light-index"><span>03</span><i></i><span>САПАНЫҢ КЕПІЛІ</span></div>
+        <div class="verification-layout"><div class="verify-intro"><p class="kicker">ТАРИХШЫНЫҢ ТЕКСЕРУІ</p><h2 id="verification-title">Әр кадрдың<br><em>өз дәлелі бар.</em></h2><p>Верификация — дайын фильмге соңғы баға ғана емес, зерттеу сапасын бүкіл жоба бойы қамтамасыз ететін үдеріс.</p><div class="verify-photo"><img src="/images/kazakhstan-yurt.jpg" alt="Қазақстандағы дәстүрлі киіз үй мен дала бейнеленген фотосурет" loading="lazy"><span><a href="https://visitworldheritage.com/en/silk-road" target="_blank" rel="noreferrer">ФОТО: WORLD HERITAGE JOURNEYS ↗</a></span></div></div>
+          <div class="verification-panel"><div class="verify-head"><span>ВЕРИФИКАЦИЯ МӘРТЕБЕСІ</span><span>01 — 03</span></div><div class="status-tabs" role="tablist" aria-label="Тексеру мәртебесін таңдау"><button class="status-tab active" data-status="0" role="tab" aria-selected="true">01 <span>Тексерілді</span></button><button class="status-tab" data-status="1" role="tab" aria-selected="false">02 <span>Түзету керек</span></button><button class="status-tab" data-status="2" role="tab" aria-selected="false">03 <span>Қабылданбады</span></button></div>
+            <div class="status-content" aria-live="polite"><span class="status-seal" id="status-seal">✓</span><p class="kicker" id="status-kicker">САРАПШЫ ҚАРАСТЫ</p><h3 id="status-title">Тексерілді</h3><p id="status-text">Негізгі тарихи тұжырымдар мен маңызды визуалды шешімдер сенімді дереккөздермен расталған. Көркем реконструкция болса, оның сипаты көрерменге түсінікті.</p></div>
+            <div class="verify-checklist"><p>ТАРИХШЫ НЕНІ ҚАРАЙДЫ?</p><ul><li>Оқиғаның уақыты, орны және хронологиясы</li><li>Себеп-салдар мен тарихи контекст</li><li>Киім, сәулет, тұрмыс және орта сәйкестігі</li><li>Дәйексөздің және көркем реконструкцияның белгіленуі</li></ul></div>
+            <div class="verify-caveat"><span>!</span><p>Елеулі қате түзетілмесе, фильм оқу қорына жіберілмейді.</p></div>
+          </div>
+        </div>
+        <div class="verification-bottom"><span>ФАКТ + КОНТЕКСТ + АШЫҚ РЕКОНСТРУКЦИЯ</span><span>Сапа тексерудің тәртібіне байланысты.</span></div>
+      </section>
+
+      <section class="section section-assessment" id="assessment" aria-labelledby="assessment-title">
+        <div class="section-index"><span>04</span><i></i><span>АШЫҚ БАҒАЛАУ</span></div>
+        <div class="assessment-header"><div><p class="kicker">КӨРКЕМ ЭФФЕКТТЕН — ТАРИХИ ДӘЛЕЛГЕ</p><h2 id="assessment-title">Әдемі кадр<br><em>қатені өтемейді.</em></h2></div><p>Тарихи дәлдік пен зерттеу жұмысы жалпы бағалаудың негізгі бөлігін құрайды.</p></div>
+        <div class="score-layout"><div class="score-bars" aria-label="Бағалау өлшемдері мен үлестері">
+          <button class="score-row active" data-criterion="0" aria-pressed="true"><span class="score-number">01</span><span class="score-name">Тарихи дәлдік және дереккөздер</span><span class="score-percent">35<small>%</small></span><span class="score-track"><i style="--score:35%"></i></span></button>
+          <button class="score-row" data-criterion="1" aria-pressed="false"><span class="score-number">02</span><span class="score-name">Тарихи талдау</span><span class="score-percent">25<small>%</small></span><span class="score-track"><i style="--score:25%"></i></span></button>
+          <button class="score-row" data-criterion="2" aria-pressed="false"><span class="score-number">03</span><span class="score-name">Сценарий және шығармашылық шешім</span><span class="score-percent">15<small>%</small></span><span class="score-track"><i style="--score:15%"></i></span></button>
+          <button class="score-row" data-criterion="3" aria-pressed="false"><span class="score-number">04</span><span class="score-name">Киноөндіріс сапасы</span><span class="score-percent">10<small>%</small></span><span class="score-track"><i style="--score:10%"></i></span></button>
+          <button class="score-row" data-criterion="4" aria-pressed="false"><span class="score-number">05</span><span class="score-name">Жеке қорғау және командалық үлес</span><span class="score-percent">15<small>%</small></span><span class="score-track"><i style="--score:15%"></i></span></button>
+        </div><article class="criterion-card" aria-live="polite"><span class="criterion-tag">БАҒАЛАУ ӨЛШЕМІ</span><span class="criterion-value" id="criterion-value">35<span>%</span></span><h3 id="criterion-title">Дәлел қайда?</h3><p id="criterion-text">Дереккөздердің сенімділігі, тарихи сәйкестік, факт пен көркем реконструкцияның ара-жігі.</p><div class="criterion-note"><span>МАҢЫЗДЫ</span><p>Жеке қорғау әр қатысушыға бөлек бағаланады.</p></div></article></div>
+        <div class="ai-note"><span class="ai-glyph">ЖИ</span><div><span>ЖИ ЖӘНЕ АКАДЕМИЯЛЫҚ АДАЛДЫҚ</span><p>ЖИ — өндіріс құралы; ол оқушының тарихи білімін алмастырмайды. ЖИ қолданылған тұстарды ашық көрсетіп, жалған дәйексөз бен ойдан шығарылған деректі шынайы факт ретінде ұсынба.</p></div><label class="understand-toggle"><input type="checkbox" id="ai-understood"><span class="toggle-track"><i></i></span><span>Түсіндім</span></label></div>
+        <p class="ai-feedback" id="ai-feedback" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="section section-quiz" id="quiz" aria-labelledby="quiz-title">
+        <div class="section-index"><span>05</span><i></i><span>ӨЗІҢДІ ТЕКСЕР</span></div>
+        <div class="quiz-layout"><div class="quiz-intro"><p class="kicker">БІЛІМДІ БЕКІТ</p><h2 id="quiz-title">Зерттеуші<br><em>дайын ба?</em></h2><p>Төрт қысқа сұраққа жауап бер. Қателессең, түсіндірме бірден көрсетіледі.</p><div class="quiz-visual"><img src="/images/silk-road-valley.jpg" alt="Жібек жолы бойындағы таулы өңірдің тарихи дерек емес, көрнекілік мақсатындағы нақты фотосуреті" loading="lazy"><span>КӨРНЕКІЛІК — ДӘЛЕЛ ЕМЕС · <a href="https://www.theatlantic.com/photo/2017/11/a-photo-trip-along-the-ancient-silk-road/546767/" target="_blank" rel="noreferrer">THE ATLANTIC ↗</a></span></div></div>
+          <div class="quiz-card"><div class="quiz-meta"><span id="quiz-count">01 / 04 СҰРАҚ</span><div><i id="quiz-progress"></i></div></div><h3 id="question-text">Фильм жасау үдерісі ең алдымен неден басталады?</h3><div id="answer-options" class="answer-options"></div><div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div><div class="quiz-controls"><span id="score-so-far">ҰПАЙ: 0</span><button id="next-question" class="button button-dark" disabled>Жауапты таңда <span>→</span></button></div></div>
+        </div>
+      </section>
+
+      <section class="finish-section" id="finish" aria-labelledby="finish-title"><div class="finish-orbit" aria-hidden="true"><span>Q</span></div><p class="kicker">ТАРИХТЫҢ КЕЛЕСІ КАДРЫ — СЕНЕН</p><h2 id="finish-title">Зертте.<br><em>Дәлелде. Баянда.</em></h2><p class="finish-text">Жақсы тарихи фильм — шындықты қызық етіп қана көрсетпейді. Ол әр тұжырымның қайдан шыққанын ашық айтады.</p><a href="#top" class="finish-link">ДӘРІСТІ ҚАЙТА ҚАРАУ <span>↑</span></a><div class="footer-line"><span>QAZTARIH · ТАРИХ КИНОСТУДИЯСЫ</span><span>ҚОСА БЕРІЛГЕН ОҚУ ТҰЖЫРЫМДАМАСЫ БОЙЫНША</span><span>ЖАРИЯЛАР АЛДЫНДА ФОТО МЕН БЕЙНЕ ҚҰҚЫҒЫН ТЕКСЕРІҢІЗ</span><span>© 2026</span></div></section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
