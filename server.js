@@ -17,6 +17,11 @@ const publicFiles = new Set([
   '/manus-routes.json',
 ]);
 
+app.get('/health', (_req, res) => res.status(200).json({ status: 'ok' }));
+app.get('/favicon.ico', (_req, res) => res.sendFile(path.join(__dirname, 'assets', 'images', 'icon.png')));
+
+const assetExtRe = /\.(?:js|mjs|css|png|jpe?g|gif|webp|svg|ico|mp4|webm|woff2?|ttf|map|json)$/i;
+
 app.use('/assets', express.static(path.join(__dirname, 'assets'), { dotfiles: 'ignore' }));
 app.use('/images', express.static(path.join(__dirname, 'images'), { dotfiles: 'ignore' }));
 app.use('/videos', express.static(path.join(__dirname, 'videos'), { dotfiles: 'ignore' }));
@@ -27,6 +32,9 @@ app.use((req, res) => {
   }
   if (publicFiles.has(req.path)) {
     return res.sendFile(path.join(__dirname, req.path.slice(1)));
+  }
+  if (assetExtRe.test(req.path)) {
+    return res.status(404).end();
   }
   return res.sendFile(path.join(__dirname, 'index.html'));
 });
